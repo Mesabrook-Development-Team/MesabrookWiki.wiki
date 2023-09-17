@@ -1,0 +1,49 @@
+<img src="https://i.imgur.com/fhSy3Dl.png" width=100>
+
+# Mesabrook Wiki
+
+### The official wiki of the Republic of Mesabrook Minecraft server!
+
+***
+
+### TABLE OF CONTENTS
+
+_Click any link below to view its page._
+
+_**Introductions**_
+
+* About the Republic.
+* About the Founding Council.
+* About the Government.
+* About the Economy.
+* Mesabrookian Symbolism.
+
+_**Cities and Towns**_
+
+* <img src="https://i.imgur.com/BZiK9Uz.png" width=10> Iron River
+* Ravenholm City
+* Sodor City
+* Midway Village
+* Spring Valley
+* Crystal Beach
+* Autumn Valley
+* Northport
+
+_**Companies**_
+
+* **Iron River**
+
+  * Iron River & Western
+  * _Adam add more here plox_
+
+* **Ravenholm City**
+
+  * Mesabrook Nuclear
+  * T-GES Mineral Works
+  * Nethercorp
+  * Dengenhart Construction Services
+  * MCTD
+  * Square Creeper
+  * Mesabrook Bell
+  * Main Street Arcade
+  * Sol House of Pizza
