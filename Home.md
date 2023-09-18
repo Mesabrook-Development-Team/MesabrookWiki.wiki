@@ -12,7 +12,7 @@ _Click any link below to view its page._
 
 _**Introductions**_
 
-* About the Republic.
+* [About the Republic.](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/About-the-Republic)
 * About the Founding Council.
 * About the Government.
 * About the Economy.
