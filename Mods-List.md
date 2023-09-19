@@ -14,3 +14,5 @@ _List is accurate as of **September 18, 2023**_
 | Carry On | Tschipp, Purplicious_Cow | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/carry-on) | Allowed per author's statement |
 | Casinocraft | Epidra2077 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/casinocraft) | [Presumably Allowed...](https://legacy.curseforge.com/minecraft/mc-mods/casinocraft/relations/dependents) |
 | Catwalks | Dmf444 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/catwalks-4) | Allowed per GNU GPL |
+| CodeChickenLib | ChickenBones, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8) | Allowed per GNU LGPL |
+| ChickenChunks | ChickenBones, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chicken-chunks-1-8) | Allowed per GNU LGPL |
