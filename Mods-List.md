@@ -19,3 +19,12 @@ _List is accurate as of **September 2023**_
 | CoFHCore | TeamCoFH | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cofh-core) | Open Source |
 | Container Fix | Tschipp | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/containerfix) | Part of Carry On, See Above. |
 | Cooking For Blockheads | BlayTheNinth | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads) | Allowed per author's [terms](https://mods.twelveiterations.com/permissions/) |
+
+## The following mods were made by the Mesabrook Team.
+
+| **Mod Name**  | **Mod Author(s)** | **Link** |
+| ------------- | ------------- | ------------- |
+| Immersibrook | CSX8600, RavenholmZombie | [GitHub](https://github.com/Mesabrook-Development-Team/Immersibrook) |
+| Traffic Control | CSX8600 | [GitHub](https://github.com/CSX8600/trafficcontrol) |
+| RailStuff | CSX8600 | [GitHub](https://github.com/CSX8600/railstuff) |
+| TickedSave | CSX8600 | [GitHub](https://github.com/CSX8600/tickedsave) |
