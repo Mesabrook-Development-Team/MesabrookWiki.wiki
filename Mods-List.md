@@ -16,3 +16,6 @@ _List is accurate as of **September 18, 2023**_
 | Catwalks | Dmf444 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/catwalks-4) | Allowed per GNU GPL |
 | CodeChickenLib | ChickenBones, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8) | Allowed per GNU LGPL |
 | ChickenChunks | ChickenBones, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chicken-chunks-1-8) | Allowed per GNU LGPL |
+| CoFHCore | TeamCoFH | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cofh-core) | Open Source |
+| Container Fix | Tschipp | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/containerfix) | Part of Carry On, See Above. |
+| Cooking For Blockheads | BlayTheNinth | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads) | Allowed per author's [terms](https://mods.twelveiterations.com/permissions/) |
