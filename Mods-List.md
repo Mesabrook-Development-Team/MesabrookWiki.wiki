@@ -12,3 +12,5 @@ _List is accurate as of **September 18, 2023**_
 | Better Records | AngrySoundTech | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/better-records) | Allowed per GNU GPL |
 | Blockcraftery | EpicSquid315 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/blockcraftery) | Allowed per MIT License |
 | Carry On | Tschipp, Purplicious_Cow | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/carry-on) | Allowed per author's statement |
+| Casinocraft | Epidra2077 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/casinocraft) | Presumably Allowed... |
+| Catwalks | Dmf444 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/catwalks-4) | Allowed per GNU GPL |
