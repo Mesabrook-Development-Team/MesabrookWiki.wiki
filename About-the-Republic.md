@@ -26,3 +26,19 @@ The Republic of Mesabrook (officially the _**Democratic Republic of Mesabrook**_
 | TLD:   | .com, .net, .gov.mb  |
 | Measures:   | Mixed (Metric and Imperial)  |
 | Road direction:   | Right side  |
+
+
+***
+## Pre-Mesabrookian History
+
+### The Free States of Ironbrook
+The Free States of Ironbrook were a confederation of states that claimed territories around the greater Ravenholm City region and southern Iron River region.
+
+Around 1425 CE, a global disaster caused by a Gamma Ray Burst led to the collapse of Ironbrook's agriculture, which created a cascading domino effect that ultimately led to the collapse of the Free States of Ironbrook.
+
+### The Republic of Newbrook
+In the wake of the collapse of the Free States of Ironbrook, the unified Republic of Newbrook was founded and consisted of territories reaching as far as the modern day Autumn Valley and Clayton regions.
+
+Archaeological discoveries have shown us that Newbrook was in the process of industrialization prior to its collapse.
+
+Newbrook collapsed due to unchecked and rampant corruption in its government. It ultimately led to a military-backed coup and the subsequent civil war led to the fall of Newbrook.
