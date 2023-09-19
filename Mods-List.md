@@ -24,7 +24,7 @@ _List is accurate as of **September 2023**_
 
 | **Mod Name**  | **Mod Author(s)** | **Link** |
 | ------------- | ------------- | ------------- |
-| Immersibrook | CSX8600, RavenholmZombie | [GitHub](https://github.com/Mesabrook-Development-Team/Immersibrook) |
+| Immersibrook | Mesabrook Development Team | [GitHub](https://github.com/Mesabrook-Development-Team/Immersibrook) |
 | Traffic Control | CSX8600 | [GitHub](https://github.com/CSX8600/trafficcontrol) |
 | RailStuff | CSX8600 | [GitHub](https://github.com/CSX8600/railstuff) |
 | TickedSave | CSX8600 | [GitHub](https://github.com/CSX8600/tickedsave) |
