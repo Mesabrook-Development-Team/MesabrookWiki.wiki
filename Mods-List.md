@@ -1,6 +1,6 @@
 ## Below is a list of all mods currently in the Mesabrook modpack.
 
-_List is accurate as of **September 18, 2023**_
+_List is accurate as of **September 2023**_
 
 | **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
 | ------------- | ------------- | ------------- | ------------- |
