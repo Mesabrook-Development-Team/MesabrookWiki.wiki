@@ -1,8 +1,14 @@
 ## Below is a list of all mods currently in the Mesabrook modpack.
 
+_List is accurate as of **September 18, 2023**_
+
 | **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
 | ------------- | ------------- | ------------- | ------------- |
 | Advanced Generators | Bdew | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/advanced-generators) | Allowed per MIT License |
 | Advanced Rocketry | Zmaster587 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/advanced-rocketry) | Allowed by mod owner |
 | Arcade Mod | SuperHB | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/arcade-mod) | Allowed per GNU GPL |
 | Backpacked | MrCrayfish | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/backpacked) | Allowed per GNU GPL |
+| BD Lib | Bdew | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/bdlib) | Allowed per MIT License |
+| Better Records | AngrySoundTech | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/better-records) | Allowed per GNU GPL |
+| Blockcraftery | EpicSquid315 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/blockcraftery) | Allowed per MIT License |
+| Carry On | Tschipp, Purplicious_Cow | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/carry-on) | Allowed per author's statement |
