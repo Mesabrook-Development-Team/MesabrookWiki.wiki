@@ -26,6 +26,10 @@ _List is accurate as of **September 2023**_
 | Custom Backgrounds | Lumien231 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-backgrounds) | Allowed per author's statement |
 | Custom Fences and Gates | Lichtraptor | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/customfence) | Allowed per GNU GPL |
 | Custom Main Menu | Lumien231 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-main-menu) | Allowed per MIT License |
+| Decocraft | RazzleberryFox, Taelnia, ProfMobius | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/decocraft) | Allowed per author's statement |
+| Dynamic Trees | MaxHyper | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dynamictrees) | Allowed per MIT License |
+| Dynamic Trees PHC | Ferreusveritas | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dtphc) | Allowed per MIT License |
+| OpenBlocks Elevator | Vnsgarcia | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator) | Allowed per MIT License |
 
 ## The following mods were made by the Mesabrook Team.
 
