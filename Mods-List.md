@@ -24,6 +24,8 @@ _List is accurate as of **September 2023**_
 | CreativeCore | CreativeMD | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/creativecore) | Allowed per GNU LGPL |
 | Culinary Construct | TheIllusiveC4 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/culinary-construct) | Allowed per GNU LGPL |
 | Custom Backgrounds | Lumien231 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-backgrounds) | Allowed per author's statement |
+| Custom Fences and Gates | Lichtraptor | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/customfence) | Allowed per GNU GPL |
+| Custom Main Menu | Lumien231 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-main-menu) | Allowed per MIT License |
 
 ## The following mods were made by the Mesabrook Team.
 
