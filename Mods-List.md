@@ -19,6 +19,11 @@ _List is accurate as of **September 2023**_
 | CoFHCore | TeamCoFH | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cofh-core) | Open Source |
 | Container Fix | Tschipp | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/containerfix) | Part of Carry On, See Above. |
 | Cooking For Blockheads | BlayTheNinth | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads) | Allowed per author's [terms](https://mods.twelveiterations.com/permissions/) |
+| CoroUtil Library | Corosus | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/coroutil) | Allowed by mod owner |
+| Corpse | Henkelmax | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/corpse) | [Allowed by mod owner](https://modrepo.de/minecraft/corpse/faq) |
+| CreativeCore | CreativeMD | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/creativecore) | Allowed per GNU LGPL |
+| Culinary Construct | TheIllusiveC4 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/culinary-construct) | Allowed per GNU LGPL |
+| Custom Backgrounds | Lumien231 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-backgrounds) | Allowed per author's statement |
 
 ## The following mods were made by the Mesabrook Team.
 
