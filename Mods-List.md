@@ -196,7 +196,7 @@ _List is accurate as of **September 2023**_
 | Platforms | ShetiPhian | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/platforms) | Allowed per custom license |
 | ProjectRed Core | MrTJP, ChickenBones, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/project-red-core) | Allowed per custom license |
 | ProjectRed Fabrication | MrTJP, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/project-red-fabrication) | Allowed per custom license |
-| ProjectRed Transmission | MrTJP, ChickenBones, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/project-red-transmission) | Allowed per custom license |
+| ProjectRed Transmission | MrTJP, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/project-red-transmission) | Allowed per custom license |
 | PTR Lib | ExampleDude | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ptrlib) | Required for Decocraft. See above. |
 
 ## The following mods were made by the Mesabrook Team.
