@@ -38,6 +38,7 @@ _List is accurate as of **September 2023**_
 | Just Fashion | AbsolemJackdaw | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-fashion) | Allowed per GNU GPL |
 | Fence Overhaul | TheWeatherPony | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fence-overhaul) | Allowed per license |
 | Forge Multipart CBE | Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cb-multipart) | Allowed per GNU LGPL |
+| Fureniku's Roads | Fureniku | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/furenikusroads) | Allowed per author's statement |
 
 ## The following mods were made by the Mesabrook Team.
 
