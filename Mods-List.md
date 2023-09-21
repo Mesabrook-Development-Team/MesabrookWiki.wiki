@@ -209,4 +209,4 @@ _List is accurate as of **September 2023**_
 
 **If you made it to the end, have some homemade lasagna, you've earned it, champ.**
 
-<img src="https://media.discordapp.net/attachments/748592485516836885/1154264301654261810/378143230_621510943470774_8489666958717930532_n.png?width=503&height=670">
+<img src="https://media.discordapp.net/attachments/748592485516836885/1154264301654261810/378143230_621510943470774_8489666958717930532_n.png" width=200>
