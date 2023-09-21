@@ -226,6 +226,10 @@ _List is accurate as of **September 2023**_
 | Securitycraft | Geforce, Bl4ckScor3, Redstone_Dubstep | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/security-craft) | Allowed per MIT License |
 | Serene Seasons | Adubbz, Forstride | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) | Allowed per author's statement |
 | Serialization Is Bad | Dogboy21 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/serializationisbad) | Allowed per MIT License |
+| Shadowfacts' Forgelin | Shadowfacts | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/shadowfacts-forgelin) | Allowed per GNU LGPL |
+| ShetiPhian Core | ShetiPhian | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/shetiphiancore) | Allowed per custom license |
+| Simply Cats! 😺🐈‍⬛🐈 | Mnesikos | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/simply-cats) | Allowed per GNU LGPL |
+| Subaraki's Common Library | Subaraki | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sublib) | Allowed per MIT License |
 
 ## The following mods were made by the Mesabrook Team.
 
