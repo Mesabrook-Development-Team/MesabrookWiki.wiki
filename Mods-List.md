@@ -35,10 +35,10 @@ _List is accurate as of **September 2023**_
 | Engineer's Decor | Wilechaote | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/engineers-decor) | Allowed per MIT License |
 | Engineer's Doors | Nihiltres | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/engineers-doors) | Allowed per author's statement |
 | Extra Utilities 2 | RWTema | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extra-utilities) | [Allowed per author's statement](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1443963-extra-utilities-v1-1-0k) |
-| Just Fashion | AbsolemJackdaw | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-fashion) | Allowed per GNU GPL |
 | Fence Overhaul | TheWeatherPony | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fence-overhaul) | Allowed per license |
 | Forge Multipart CBE | Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cb-multipart) | Allowed per GNU LGPL |
 | Fureniku's Roads | Fureniku | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/furenikusroads) | Allowed per author's statement |
+| Just Fashion | AbsolemJackdaw | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-fashion) | Allowed per GNU GPL |
 
 ## The following mods were made by the Mesabrook Team.
 
