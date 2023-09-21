@@ -231,6 +231,67 @@ _List is accurate as of **September 2023**_
 | Simply Cats! 😺🐈‍⬛🐈 | Mnesikos | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/simply-cats) | Allowed per GNU LGPL |
 | Subaraki's Common Library | Subaraki | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sublib) | Allowed per MIT License |
 
+### T
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Tails | Kihira | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tails) | Allowed per author's statement |
+| Tiny Mob Farm | David Ma | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tiny-mob-farm) | Allowed per author's statement |
+| Tough As Nails | Adubbz, Forstride | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tough-as-nails) | Allowed per author's statement |
+| Track API | Cam72cam | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/track-api) | Allowed per MIT License |
+
+### U
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Universal Mod Core | Cam72cam | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/universal-mod-core) | Allowed per GNU LGPL |
+
+### V
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Nothing | N/A | N/A | N/A |
+
+### W
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Web Displays | Montoyo | [Author's Website](https://montoyo.net/wdwiki/index.php?title=Main_Page#Mod_License) | Allowed Currently |
+| Wireless Redstone CBE | Covers1624, ChickenBones | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wireless-redstone-cbe) | Allowed per MIT License |
+| WorldEdit | Covers1624, ChickenBones | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/worldedit) | Allowed per GNU GPL |
+
+### X
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| XNET | McJty | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/worldedit) | Allowed per MIT License |
+
+### Y
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Nothing | N/A | N/A | N/A |
+
+### Z
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Zetta Industries | Marcin212 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zetta-industries) | Allowed per Custom License |
+
 ## The following mods were made by the Mesabrook Team.
 
 *[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
