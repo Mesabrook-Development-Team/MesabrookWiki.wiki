@@ -2,15 +2,27 @@
 
 _List is accurate as of **September 2023**_
 
+### A
+
 | **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
 | ------------- | ------------- | ------------- | ------------- |
 | Advanced Generators | Bdew | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/advanced-generators) | Allowed per MIT License |
 | Advanced Rocketry | Zmaster587 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/advanced-rocketry) | Allowed by mod owner |
 | Arcade Mod | SuperHB | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/arcade-mod) | Allowed per GNU GPL |
+
+### B
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
 | Backpacked | MrCrayfish | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/backpacked) | Allowed per GNU GPL |
 | BD Lib | Bdew | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/bdlib) | Allowed per MIT License |
 | Better Records | AngrySoundTech | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/better-records) | Allowed per GNU GPL |
 | Blockcraftery | EpicSquid315 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/blockcraftery) | Allowed per MIT License |
+
+### C
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
 | Carry On | Tschipp, Purplicious_Cow | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/carry-on) | Allowed per author's statement |
 | Casinocraft | Epidra2077 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/casinocraft) | [Presumably Allowed...](https://legacy.curseforge.com/minecraft/mc-mods/casinocraft/relations/dependents) |
 | Catwalks | Dmf444 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/catwalks-4) | Allowed per GNU GPL |
@@ -26,15 +38,30 @@ _List is accurate as of **September 2023**_
 | Custom Backgrounds | Lumien231 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-backgrounds) | Allowed per author's statement |
 | Custom Fences and Gates | Lichtraptor | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/customfence) | Allowed per GNU GPL |
 | Custom Main Menu | Lumien231 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-main-menu) | Allowed per MIT License |
+
+### D
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
 | Decocraft | RazzleberryFox, Taelnia, ProfMobius | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/decocraft) | Allowed per author's statement |
 | Dynamic Trees | MaxHyper | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dynamictrees) | Allowed per MIT License |
 | Dynamic Trees PHC | Ferreusveritas | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dtphc) | Allowed per MIT License |
+
+### E
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
 | Elevator (OpenBlocks) | Vnsgarcia | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator) | Allowed per MIT License |
 | EnderStorage | ChickenBones, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-8) | Allowed per MIT License |
 | EnderTanks | ShetiPhian | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/endertanks) | Allowed per [Custom License](https://www.curseforge.com/minecraft/mc-mods/endertanks#license) |
 | Engineer's Decor | Wilechaote | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/engineers-decor) | Allowed per MIT License |
 | Engineer's Doors | Nihiltres | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/engineers-doors) | Allowed per author's statement |
 | Extra Utilities 2 | RWTema | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extra-utilities) | [Allowed per author's statement](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1443963-extra-utilities-v1-1-0k) |
+
+### F
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
 | Fence Overhaul | TheWeatherPony | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fence-overhaul) | Allowed per license |
 | Forge Multipart CBE | Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cb-multipart) | Allowed per GNU LGPL |
 | Fureniku's Roads | Fureniku | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/furenikusroads) | Allowed per author's statement |
