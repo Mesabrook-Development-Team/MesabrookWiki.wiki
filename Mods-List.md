@@ -199,6 +199,34 @@ _List is accurate as of **September 2023**_
 | ProjectRed Transmission | MrTJP, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/project-red-transmission) | Allowed per custom license |
 | PTR Lib | ExampleDude | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ptrlib) | Required for Decocraft. [See above.](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List#d) |
 
+### Q
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Nothing | N/A | N/A | N/A |
+
+### R
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Rad Metabolosis | Somedudewilson | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rad-metabolosis) | Allowed per GNU GPL |
+| Redstone Flux | TeamCoFH | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/redstone-flux) | Allowed per custom license |
+| Resource Loader | Lumien | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/resource-loader) | Allowed per author's statement |
+
+### S
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Securitycraft | Geforce, Bl4ckScor3, Redstone_Dubstep | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/security-craft) | Allowed per MIT License |
+| Serene Seasons | Adubbz, Forstride | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) | Allowed per author's statement |
+| Serialization Is Bad | Dogboy21 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/serializationisbad) | Allowed per MIT License |
+
 ## The following mods were made by the Mesabrook Team.
 
 *[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
