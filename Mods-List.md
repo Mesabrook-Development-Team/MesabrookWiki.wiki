@@ -156,6 +156,30 @@ _List is accurate as of **September 2023**_
 | Malisis Core | Ordinastie | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/malisiscore) | Allowed per MIT License |
 | Malisis Doors | Ordinastie | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/malisisdoors) | Allowed per MIT License |
 | Malisis Blocks | Ordinastie | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/malisisblocks) | Allowed per MIT License |
+| McJtyLib | McJty | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mcjtylib) | Allowed per MIT License |
+| MDX Lib | Ri5ux | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mdxlib) | Open Source |
+| Minecraft Chromium Embedded Framework | Montoyo | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mcef) | Open Source |
+| Modern Warfare 2 Contagion | Vic4Games, Vic4GamesTeam | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/vics-modern-warfare-mod) | Unknown, not listed |
+| MrCrayfish's Furniture Mod | MrCrayfish | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mrcrayfish-furniture-mod) | Allowed per GNU GPL |
+| MrTJP Core | MrTJP, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mrtjpcore) | Allowed per GNU GPL |
+| Mystical Lib | EpicSquid, Elucent | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mysticallib) | Allowed per MIT License |
+
+### N
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| NuclearCraft | Tomdodd4598 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/nuclearcraft-mod) | Allowed per author's statement |
+
+### O
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| OCDevices | Ben_mkiv | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ocdevices) | Unknown, not listed |
+| Online Picture Frame | CreativeMD | [Minecraft Forums](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2621897-onlinepictureframe-v1-2-3-simplebutpowerful-the) | Allowed per author's statement |
 
 ## The following mods were made by the Mesabrook Team.
 
