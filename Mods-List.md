@@ -109,6 +109,16 @@ _List is accurate as of **September 2023**_
 | ------------- | ------------- | ------------- | ------------- |
 | Nothing | N/A | N/A | N/A |
 
+### L
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| LibVulpes | Zmaster587 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/libvulpes) | Allowed per author's statement |
+| Lightweight Blood Mechanics | Ri5ux | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lightweight-blood-mechanics) | Unknown, not listed |
+| Localized Weather & Storms | Corosus | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/weather-storms-tornadoes) | Allowed per author's statement |
+| Locks | Melonslise | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/locks) | Allowed per author's statement |
+| Lunatrius Core | Lunatrius | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lunatriuscore) | Allowed per MIT License |
+
 ## The following mods were made by the Mesabrook Team.
 
 | **Mod Name**  | **Mod Author(s)** | **Link** |
