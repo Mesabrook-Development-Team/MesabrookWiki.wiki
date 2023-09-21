@@ -70,7 +70,28 @@ _List is accurate as of **September 2023**_
 
 | **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
 | ------------- | ------------- | ------------- | ------------- |
-| Gauges and Switches | Wilechatoe | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/redstone-gauges-and-switches) | Allowed per license |
+| Gauges and Switches | Wilechatoe | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/redstone-gauges-and-switches) | Allowed per MIT license |
+
+### H
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Hats | OhaiiChun | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/hats) | Allowed per GNU LGPL |
+
+### I
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| iChunUtil | OhaiiChun | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ichunutil) | Allowed per GNU LGPL |
+| Immersive Craft | McJty | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-craft) | Allowed per MIT License |
+| Immersive Engineering | BluSunrize | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-engineering) | Allowed per author's statement |
+| Immersive Petroleum | Flaxbeard | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-petroleum) | Allowed per author's statement |
+| Immersive Posts | TwistedGate | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersiveposts) | Allowed per author's statement |
+| Immersive Railroading | Cam72cam | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-railroading) | Allowed per GNU LGPL |
+| Immersive Technology | Tgstyle0 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mct-immersive-technology) | Allowed per GNU GPL |
+| Immersive Vehicles | Don_bruce | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecraft-transport-simulator) | Unknown, Not Listed |
+| In-game Account Switcher | The_Fireplace | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/in-game-account-switcher) | Allowed per GNU LGPL |
+| Industrial Wires | Malte0811 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/industrial-wires) | Allowed per GNU GPL |
 
 ### J
 
