@@ -52,5 +52,5 @@ _**Meta**_
 
 *This section is for things related to Mesabrook as a project*
 
-* Mods List
+* [Mods List](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)
 * Resource Packs List
