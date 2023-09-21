@@ -4,6 +4,8 @@
 
 ### The official wiki of the Republic of Mesabrook Minecraft server!
 
+## Looking for the Immersibrook wiki? [Click Here](https://github.com/Mesabrook-Development-Team/Immersibrook/wiki)
+
 ***
 
 ### TABLE OF CONTENTS
