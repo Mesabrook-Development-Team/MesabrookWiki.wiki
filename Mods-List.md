@@ -192,7 +192,8 @@ _List is accurate as of **September 2023**_
 
 | **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
 | ------------- | ------------- | ------------- | ------------- |
-| OCDevices | Ben_mkiv | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ocdevices) | Unknown, not listed |
+| Pam's Harvestcraft | Pamela Collins | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft) | Allowed per author's statement |
+| Platforms | ShetiPhian | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/platforms) | Allowed per custom license |
 
 ## The following mods were made by the Mesabrook Team.
 
