@@ -206,3 +206,7 @@ _List is accurate as of **September 2023**_
 | RailStuff | CSX8600 | [GitHub](https://github.com/CSX8600/railstuff) |
 | TickedSave | CSX8600 | [GitHub](https://github.com/CSX8600/tickedsave) |
 | Just A Basic Concrete Mod | RavenholmZombie | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-a-basic-concrete-mod) | Allowed per GNU GPL |
+
+**If you made it to the end, have some homemade lasagna, you've earned it, champ.**
+
+<img src="https://media.discordapp.net/attachments/748592485516836885/1154264301654261810/378143230_621510943470774_8489666958717930532_n.png?width=503&height=670">
