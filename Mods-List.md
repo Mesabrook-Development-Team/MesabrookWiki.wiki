@@ -98,6 +98,16 @@ _List is accurate as of **September 2023**_
 | **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
 | ------------- | ------------- | ------------- | ------------- |
 | Just Fashion | AbsolemJackdaw | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-fashion) | Allowed per GNU GPL |
+| Just A Basic Concrete Mod | RavenholmZombie | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-a-basic-concrete-mod) | Allowed per GNU GPL |
+| Just Enough Items | Mezz | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei) | Allowed per MIT License |
+| Just Enough Petroleum | BordListian | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-enough-petroleum) | Allowed |
+| Just Enough IDs | Runemoro, ZombieHDGaming | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jeid) | Allowed per MIT License |
+
+### K
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Nothing | N/A | N/A | N/A |
 
 ## The following mods were made by the Mesabrook Team.
 
