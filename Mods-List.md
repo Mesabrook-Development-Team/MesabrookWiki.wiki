@@ -180,6 +180,19 @@ _List is accurate as of **September 2023**_
 | ------------- | ------------- | ------------- | ------------- |
 | OCDevices | Ben_mkiv | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ocdevices) | Unknown, not listed |
 | Online Picture Frame | CreativeMD | [Minecraft Forums](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2621897-onlinepictureframe-v1-2-3-simplebutpowerful-the) | Allowed per author's statement |
+| Open Computers | Sangar, Vexatos, Payonel, Magik6k, Lord Joda | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/opencomputers) | Allowed per MIT License |
+| Open Computers XNET Driver | Davenonymous | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/oc-xnet-driver) | Allowed per MIT License |
+| Open Printer | MichiyoRavencroft | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/openprinter) | Allowed per author's statement |
+| Open Security | MichiyoRavencroft | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/opensecurity) | Allowed per MIT License |
+| OreLib | OreCruncher | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/orelib) | Allowed per MIT License |
+
+### P
+
+*[Back to top](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)*
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| OCDevices | Ben_mkiv | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ocdevices) | Unknown, not listed |
 
 ## The following mods were made by the Mesabrook Team.
 
