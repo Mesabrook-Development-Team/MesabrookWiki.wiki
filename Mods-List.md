@@ -98,7 +98,6 @@ _List is accurate as of **September 2023**_
 | **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
 | ------------- | ------------- | ------------- | ------------- |
 | Just Fashion | AbsolemJackdaw | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-fashion) | Allowed per GNU GPL |
-| Just A Basic Concrete Mod | RavenholmZombie | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-a-basic-concrete-mod) | Allowed per GNU GPL |
 | Just Enough Items | Mezz | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei) | Allowed per MIT License |
 | Just Enough Petroleum | BordListian | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-enough-petroleum) | Allowed |
 | Just Enough IDs | Runemoro, ZombieHDGaming | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jeid) | Allowed per MIT License |
@@ -119,6 +118,17 @@ _List is accurate as of **September 2023**_
 | Locks | Melonslise | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/locks) | Allowed per author's statement |
 | Lunatrius Core | Lunatrius | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lunatriuscore) | Allowed per MIT License |
 
+### M
+
+| **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
+| ------------- | ------------- | ------------- | ------------- |
+| Macaw's Doors | Sketch Macaw | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/macaws-doors) | Allowed per author's statement |
+| Macaw's Windows | Sketch Macaw | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/macaws-windows) | Allowed per author's statement |
+| Macaw's Furniture | Sketch Macaw | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/macaws-furniture) | Allowed per author's statement |
+| Malisis Core | Ordinastie | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/malisiscore) | Allowed per MIT License |
+| Malisis Doors | Ordinastie | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/malisisdoors) | Allowed per MIT License |
+| Malisis Blocks | Ordinastie | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/malisisblocks) | Allowed per MIT License |
+
 ## The following mods were made by the Mesabrook Team.
 
 | **Mod Name**  | **Mod Author(s)** | **Link** |
@@ -127,3 +137,4 @@ _List is accurate as of **September 2023**_
 | Traffic Control | CSX8600 | [GitHub](https://github.com/CSX8600/trafficcontrol) |
 | RailStuff | CSX8600 | [GitHub](https://github.com/CSX8600/railstuff) |
 | TickedSave | CSX8600 | [GitHub](https://github.com/CSX8600/tickedsave) |
+| Just A Basic Concrete Mod | RavenholmZombie | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/just-a-basic-concrete-mod) | Allowed per GNU GPL |
