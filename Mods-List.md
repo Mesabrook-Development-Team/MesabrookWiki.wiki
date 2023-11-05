@@ -62,7 +62,6 @@ _List is accurate as of **September 2023**_
 
 | **Mod Name**  | **Mod Author(s)** | **Link** | **Redistribution Permission** |
 | ------------- | ------------- | ------------- | ------------- |
-| Elevator (OpenBlocks) | Vnsgarcia | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator) | Allowed per MIT License |
 | EnderStorage | ChickenBones, Covers1624 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-8) | Allowed per MIT License |
 | EnderTanks | ShetiPhian | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/endertanks) | Allowed per [Custom License](https://www.curseforge.com/minecraft/mc-mods/endertanks#license) |
 | Engineer's Decor | Wilechaote | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/engineers-decor) | Allowed per MIT License |
