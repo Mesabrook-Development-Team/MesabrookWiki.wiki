@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/fhSy3Dl.png" width=100>
+<img src="https://i.imgur.com/CDFfpBX.png" width=100>
 
 # Mesabrook Wiki
 
