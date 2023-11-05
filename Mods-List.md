@@ -22,7 +22,6 @@ _List is accurate as of **September 2023**_
 | ------------- | ------------- | ------------- | ------------- |
 | Backpacked | MrCrayfish | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/backpacked) | Allowed per GNU GPL |
 | BD Lib | Bdew | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/bdlib) | Allowed per MIT License |
-| Better Records | AngrySoundTech | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/better-records) | Allowed per GNU GPL |
 | Blockcraftery | EpicSquid315 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/blockcraftery) | Allowed per MIT License |
 
 ### C
