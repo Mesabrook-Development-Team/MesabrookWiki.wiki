@@ -34,7 +34,7 @@ The Republic of Mesabrook (officially the _**Democratic Republic of Mesabrook**_
 ### The Free States of Ironbrook
 The Free States of Ironbrook were a confederation of states that claimed territories around the greater Ravenholm City region and southern Iron River region.
 
-Around 1425 CE, a global disaster caused by a Gamma Ray Burst led to the collapse of Ironbrook's agriculture, which created a cascading domino effect that ultimately led to the collapse of the Free States of Ironbrook.
+Around 1425 CE, a global disaster caused by the eruption of a super volcano led to the collapse of Ironbrook's agriculture, which created a cascading domino effect that ultimately led to the collapse of the Free States of Ironbrook.
 
 ### The Republic of Newbrook
 In the wake of the collapse of the Free States of Ironbrook, the unified Republic of Newbrook was founded and consisted of territories reaching as far as the modern day Autumn Valley and Clayton regions.
