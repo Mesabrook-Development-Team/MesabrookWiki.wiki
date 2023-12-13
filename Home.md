@@ -46,7 +46,7 @@ _**Companies**_
   * Dengenhart Construction Services
   * MCTD
   * Square Creeper
-  * Mesabrook Bell
+  * [Mesabrook Bell](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mesabrook-Bell)
   * Main Street Arcade
   * Sol House of Pizza
 
