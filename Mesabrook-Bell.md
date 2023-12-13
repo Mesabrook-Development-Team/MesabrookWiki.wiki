@@ -14,3 +14,4 @@ Mesabrook Bell is a [state-owned enterprise (SOE)](https://en.wikipedia.org/wiki
 | **Industry**  | *Telecommunications, Retail, Research and Development* |
 | **Net Worth**  | *MBD$2,000,000,000* |
 | **TLD**  | *@bell.com* |
+| **Workforce**  | *150* |
