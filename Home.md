@@ -40,11 +40,11 @@ _**Companies**_
 
 * **Ravenholm City**
 
-  * Mesabrook Nuclear
+  * Ravenholm City Power
   * T-GES Mineral Works
-  * Nethercorp
+  * Nether Corporation
   * Dengenhart Construction Services
-  * MCTD
+  * Mesabrook Smartdevices Assembly Company (MSAC)
   * Square Creeper
   * [Mesabrook Bell](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mesabrook-Bell)
   * Main Street Arcade
