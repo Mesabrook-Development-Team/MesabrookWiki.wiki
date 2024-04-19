@@ -49,3 +49,23 @@ _**Companies**_
   * [Mesabrook Bell](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mesabrook-Bell)
   * Main Street Arcade
   * Sol House of Pizza
+
+* **Sodor**
+
+  * Sodor Logging Company
+  * Junk In The Trunk Storage Solutions LTD.
+
+* **Crystal Beach**
+
+  * Crystal Beach Pacific Railroad
+  * Genericraft
+  * Publix Power
+
+* **Autumn Valley**
+
+  * Mesabrook Crossings and Traffic Devices Company (MCTD)
+  * Mesabrook Mob Drops Company LTD.
+  * Autumn Valley Electric
+  * Gamearoo's Computer Stores LTD.
+
+
