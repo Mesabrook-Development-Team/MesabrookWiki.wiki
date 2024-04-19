@@ -49,10 +49,3 @@ _**Companies**_
   * [Mesabrook Bell](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mesabrook-Bell)
   * Main Street Arcade
   * Sol House of Pizza
-
-_**Meta**_
-
-*This section is for things related to Mesabrook as a project*
-
-* [Mods List](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mods-List)
-* Resource Packs List
