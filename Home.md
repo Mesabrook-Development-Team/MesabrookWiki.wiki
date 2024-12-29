@@ -49,6 +49,7 @@ _**Companies**_
   * [Mesabrook Bell](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mesabrook-Bell)
   * Main Street Arcade
   * Sol House of Pizza
+  * Sunrise Grocery
 
 * **Sodor**
 
