@@ -19,3 +19,5 @@ The Nether Corporation (NetherCorp) is a private company that specializes in the
 ***
 ## History
 Prior to divestiture, Nether Corporation was a vertically integrated company under the greater Leviathan, LLC. Monopoly known as Leviathan Nether Company, LNC. During Leviathan, LLC's divestiture, LNC was spun off as Nether Corporation and sold to Counselor RavenholmZombie in its entirety.
+
+After the sale, Nether Corporation's headquarters was relocated from Autumn Valley to Mesabrook Center in downtown Ravenholm City. Operations in Spring Valley continued after significant renovations, including the construction of a new location in the Nether and a new lava harvesting platform.
