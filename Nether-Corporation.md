@@ -15,3 +15,7 @@ The Nether Corporation (NetherCorp) is a private company that specializes in the
 | **Net Worth**  | *~MBD$5,000,000* |
 | **TLD**  | *@nethercorp.com* |
 | **Workforce**  | *25* |
+
+***
+## History
+Prior to divestiture, Nether Corporation was a vertically integrated company under the greater Leviathan, LLC. Monopoly known as Leviathan Nether Company, LNC. During Leviathan, LLC's divestiture, LNC was spun off as Nether Corporation and sold to Counselor RavenholmZombie in its entirety.
