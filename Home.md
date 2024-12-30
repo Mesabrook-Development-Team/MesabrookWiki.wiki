@@ -42,7 +42,7 @@ _**Companies**_
 
   * Ravenholm City Power
   * T-GES Mineral Works
-  * Nether Corporation
+  * [Nether Corporation](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Nether-Corporation)
   * Dengenhart Construction Services
   * [Mesabrook Smartdevices Assembly Company (MSAC)](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mesabrook-Smartdevices-Assembly-Company)
   * Square Creeper
