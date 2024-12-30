@@ -45,7 +45,7 @@ _**Companies**_
   * [Nether Corporation](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Nether-Corporation)
   * Dengenhart Construction Services
   * [Mesabrook Smartdevices Assembly Company (MSAC)](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mesabrook-Smartdevices-Assembly-Company)
-  * Square Creeper
+  * [Square Creeper](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Square-Creeper)
   * [Mesabrook Bell](https://github.com/Mesabrook-Development-Team/MesabrookWiki/wiki/Mesabrook-Bell)
   * Main Street Arcade
   * Sol House of Pizza
