@@ -1,6 +1,6 @@
-<img src="https://i.imgur.com/t5KTQUn.png" width=400>
+<img src="https://iili.io/3jMIlfa.png" width=400>
 <br>
-<i>Mesabrook Bell's current logo as of December, 2023.</i>
+<i>Mesabrook Bell's current logo as of April, 2025.</i>
 
 ***
 ## Introduction
